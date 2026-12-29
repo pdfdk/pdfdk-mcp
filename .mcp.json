@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "pdfdk": {
+      "url": "https://pdf.dk/api/mcp"
+    }
+  }
+}
